@@ -33,14 +33,19 @@ und Event-Driven-Delta-Updates: [`docs/agent-notes.md`](docs/agent-notes.md) §3
 
 - `mdbook build` — render `src/` to `book/` (gitignored). Run from the repo root.
 - `mdbook serve` — live-reloading preview at <http://localhost:3000>.
-- `npm run ver` — deploy: pushes `book/` to the `gh-pages` branch via `gh-pages`, with `--nojekyll` and `--cname wissen-ahrensburg.de`. Deploy is manual (no CI workflow in this repo).
+- `./build.sh` — deploy to own server: clean `mdbook build`, aborts if `book/index.html` is
+  missing, then `rsync --delete book/` to `/var/www/wissen-ahrensburg.de/` — dry run first, live
+  only after interactive `j` confirmation. Needs `mdbook`, `mdbook-mermaid`, `rsync` and
+  `~/.geheim/geheim.env` with `DEPLOY_USER` and `DOMAINE` (never commit or print that file).
+- `npm run ver` — alternative deploy: pushes `book/` to the `gh-pages` branch via `gh-pages`, with `--nojekyll` and `--cname wissen-ahrensburg.de`. Needs `npm install` first (the `gh-pages` binary is a gitignored dev dependency) → `mdbook build` → `npm run ver`.
 
-Full deploy sequence: `npm install` (the `gh-pages` binary is a dev dependency and `node_modules/` is gitignored, so it's absent on a fresh checkout) → `mdbook build` → `npm run ver`.
+Deploy is manual either way (no CI workflow in this repo); the KI never deploys on its own.
 
 `mdbook` is a Rust binary (`~/.cargo/bin/mdbook`), not an npm dependency. The build also needs
-`mdbook-mermaid` (preprocessor for the diagram in `src/openwiki/architecture.md`). Pin it to a
-version that supports mdBook 0.4.x — `cargo install mdbook-mermaid --version 0.14.0`; newer
-releases target mdBook 0.5 and fail with "Unable to parse the input". Its vendored assets
+`mdbook-mermaid` (preprocessor for the diagram in `src/openwiki/architecture.md`). Current setup:
+mdBook 0.5.4 with mdbook-mermaid 0.17.1 (`cargo install mdbook mdbook-mermaid`); the warning
+"built against version 0.5.0 of mdbook" is harmless. mdbook-mermaid ≤ 0.14 only works with
+mdBook 0.4.x — keep both on the same major line. Its vendored assets
 `mermaid.min.js` / `mermaid-init.js` live at the repo root and are checked in.
 
 ## Structure & conventions
