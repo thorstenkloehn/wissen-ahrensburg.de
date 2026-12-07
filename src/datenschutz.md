@@ -13,8 +13,6 @@ Diese Website ist eine statische Seite (erstellt mit [mdBook](https://rust-lang.
 
 Damit die Seite in Ihrem Browser angezeigt werden kann, muss der Server Ihre IP-Adresse kurzzeitig verarbeiten. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO).
 
-## Domain und DNS
-Die Domain wissen-ahrensburg.de ist bei der INWX GmbH, Prinzessinnenstr. 30, 10969 Berlin, Deutschland registriert, dort werden auch die DNS-Einträge verwaltet. INWX übersetzt den Domainnamen in die IP-Adresse unseres Servers. Die Inhalte dieser Website werden nicht über INWX ausgeliefert.
 
 ## Keine Server-Logfiles
 Der Webserver speichert keine Zugriffsprotokolle (Server-Logfiles). IP-Adresse, Uhrzeit und aufgerufene Seiten werden nach der Auslieferung der Seite nicht gespeichert.
