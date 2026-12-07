@@ -8,15 +8,23 @@ Verantwortliche Stelle im Sinne der Datenschutzgesetze, insbesondere der EU-Date
 * Telefon: 04102-2 17 40 07
 * E-Mail: thorstenkloehn@gmail.com
 
-## Hosting und Server-Logfiles
-Diese Website ist eine statische Seite (erstellt mit [mdBook](https://rust-lang.github.io/mdBook/)) und wird über **GitHub Pages** ausgeliefert. Anbieter ist GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, für Nutzer in der EU vertreten durch GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande.
+## Hosting
+Diese Website ist eine statische Seite (erstellt mit [mdBook](https://rust-lang.github.io/mdBook/)) und liegt auf einem Server von **BERO HOST**, Inhaber Andreas Beck, Am Spielacker 18a, 63571 Gelnhausen, Deutschland. Die Server stehen in Rechenzentren in Frankfurt am Main (Deutschland). Mit BERO HOST haben wir einen Vertrag über die Auftragsverarbeitung nach Art. 28 DSGVO geschlossen. Darin verpflichtet sich BERO HOST, die Daten nur nach unseren Weisungen zu verarbeiten und angemessen zu schützen. Eine Übermittlung in Länder außerhalb der EU findet nicht statt.
 
-Beim Aufruf der Seite verarbeitet GitHub automatisch technische Zugriffsdaten (Server-Logfiles), z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite und verwendeter Browser. Diese Verarbeitung erfolgt auf Grundlage unseres berechtigten Interesses an einer sicheren und funktionsfähigen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO) und liegt außerhalb unseres Einflussbereichs. Näheres regelt die Datenschutzerklärung von GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+Damit die Seite in Ihrem Browser angezeigt werden kann, muss der Server Ihre IP-Adresse kurzzeitig verarbeiten. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO).
 
-Soweit GitHub Daten außerhalb der EU/des EWR verarbeitet, stützt sich der Transfer auf Standardvertragsklauseln bzw., soweit anwendbar, auf das **EU-US Data Privacy Framework (DPF)**, dem GitHub, Inc. beigetreten ist. Das frühere „EU-US Privacy Shield“ ist seit dem Schrems-II-Urteil des EuGH (2020) nicht mehr gültig und wurde durch das DPF ersetzt.
+## Domain und DNS
+Die Domain wissen-ahrensburg.de ist bei der INWX GmbH, Prinzessinnenstr. 30, 10969 Berlin, Deutschland registriert, dort werden auch die DNS-Einträge verwaltet. INWX übersetzt den Domainnamen in die IP-Adresse unseres Servers. Die Inhalte dieser Website werden nicht über INWX ausgeliefert.
+
+## Keine Server-Logfiles
+Der Webserver speichert keine Zugriffsprotokolle (Server-Logfiles). IP-Adresse, Uhrzeit und aufgerufene Seiten werden nach der Auslieferung der Seite nicht gespeichert.
+
+Auch ein Fehlerprotokoll mit personenbezogenen Daten wird nicht aufbewahrt. Ihre IP-Adresse wird also weder in einem Zugriffs- noch in einem Fehlerprotokoll gespeichert.
 
 ## Keine Cookies, kein Tracking, keine Nutzerkonten
-Diese Website ist eine rein statische Wissensdatenbank ohne eigenes Content-Management-System. Wir setzen keine eigenen Cookies, binden keine Analyse- oder Tracking-Dienste ein und bieten keine Registrierung oder Benutzerkonten an. Eine Bearbeitung der Inhalte durch Besucher ist über die Website selbst nicht möglich. Da keine technisch nicht notwendigen Cookies oder vergleichbaren Technologien zum Einsatz kommen, ist eine Einwilligung nach § 25 TTDSG nicht erforderlich.
+Diese Website ist eine rein statische Wissensdatenbank ohne eigenes Content-Management-System. Wir setzen keine eigenen Cookies, binden keine Analyse- oder Tracking-Dienste ein und bieten keine Registrierung oder Benutzerkonten an. Eine Bearbeitung der Inhalte durch Besucher ist über die Website selbst nicht möglich.
+
+Die Seite merkt sich lediglich im lokalen Speicher Ihres Browsers (Local Storage), welches Farbschema Sie gewählt haben und ob die Seitenleiste ein- oder ausgeklappt ist. Diese Angaben verlassen Ihr Gerät nicht, werden nicht an uns übertragen und dienen allein der von Ihnen gewünschten Darstellung. Da keine technisch nicht notwendigen Cookies oder vergleichbaren Technologien zum Einsatz kommen, ist eine Einwilligung nach § 25 TDDDG nicht erforderlich.
 
 ## Externe Links
 Auf einigen Seiten verweisen wir mit gewöhnlichen Hyperlinks auf externe Angebote, z. B. auf YouTube-Playlists von Schwesterprojekten. Diese Links öffnen die Zielseite lediglich; es findet keine Einbettung (kein iFrame-/Embed) statt, sodass beim Aufruf unserer Seite selbst keine Daten an die verlinkten Anbieter übertragen werden. Erst wenn Sie einen Link aktiv anklicken, gelten die Datenschutzbestimmungen des jeweiligen Anbieters, z. B. für YouTube die der Google Ireland Limited: <https://policies.google.com/privacy>.
@@ -35,8 +43,8 @@ Sofern Sie uns eine Einwilligung erteilt haben, können Sie diese jederzeit mit 
 
 Sie können sich jederzeit mit einer Beschwerde an eine Aufsichtsbehörde wenden, z. B. an die für Schleswig-Holstein zuständige Behörde, das Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD): <https://www.datenschutzzentrum.de/>, oder an die Aufsichtsbehörde Ihres eigenen Wohnsitzes.
 
-## KI-generierte Inhalte
-Einige Inhalte dieser Website wurden mit Hilfe von KI-Tools (u. a. Sprachmodellen wie GitHub Copilot) erstellt und redaktionell überarbeitet. Die fertigen Textinhalte werden ausschließlich im Rahmen dieses Repositorys verwaltet und als statische Seite über GitHub Pages veröffentlicht. Eine gesonderte Speicherung oder Verarbeitung personenbezogener Besucherdaten durch die eingesetzten KI-Anbieter findet nicht statt, da diese Tools nur redaktionell bei der Texterstellung eingesetzt werden und keinen Zugriff auf Besucherdaten der veröffentlichten Website haben.
+## Einsatz von KI-Tools
+Die Inhalte dieser Website entstehen mit Unterstützung von KI-Tools (u. a. Claude Code, ein KI-Programm von Anthropic, sowie Sprachmodelle von Google (Gemini) und OpenAI). Die KI schlägt Themen vor, erstellt Textentwürfe und prüft Rechtschreibung, Grammatik, Zeichensetzung und Stil; jede Seite wird vor der Veröffentlichung redaktionell geprüft und freigegeben (siehe den Transparenzhinweis gemäß Art. 50 EU AI Act auf den Inhaltsseiten). Die Texte werden in diesem Repository verwaltet und als statische Seite auf unserem Server veröffentlicht. Die KI-Anbieter haben keinen Zugriff auf Besucherdaten der veröffentlichten Website.
 
 ## Änderung dieser Datenschutzerklärung
 Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen an der Website umzusetzen, z. B. bei der Einführung neuer Funktionen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.
@@ -44,4 +52,4 @@ Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets de
 ## Fragen zum Datenschutz
 Wenn Sie Fragen zum Datenschutz haben, schreiben Sie uns bitte eine E-Mail an die oben genannte Adresse.
 
-*Diese Datenschutzerklärung basiert auf dem [Datenschutzerklärungs-Generator der activeMind AG](https://www.activemind.de/datenschutz/datenschutzhinweis-generator/) und wurde für den tatsächlichen Betrieb dieser Website (statisches mdBook auf GitHub Pages, Stand 2026) angepasst.*
+*Diese Datenschutzerklärung basiert auf dem [Datenschutzerklärungs-Generator der activeMind AG](https://www.activemind.de/datenschutz/datenschutzhinweis-generator/) und wurde für den tatsächlichen Betrieb dieser Website (statisches mdBook auf einem Server von BERO HOST in Deutschland, Stand 2026) angepasst.*
