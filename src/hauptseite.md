@@ -44,6 +44,9 @@ Für aktuelle Anliegen, tagesaktuelle Meldungen, Termine und weiterführende Rec
 * **[Ahrensburg Blog](https://ahrensburg-blog.de/):** Der lebendige Lifestyle- und Stadtblog über Cafés, Spielplätze, lokale Events, Vereinsleben (z. B. SSC Hagen) und Ausflugsziele in und um die Schlossstadt.
 * **[Übersicht der Ahrensburger Nachrichtenseiten](ahrensburg-nachrichten-website.md):** Weitere Medien, Lokalzeitungen und Nachrichtenquellen im Überblick.
 
+## Schwesterprojekt
+* [coding-ahrensburg.de](https://coding-ahrensburg.de)
+* [coding-thorsten.de](https://coding-thorsten.de)
 ---
 
 *Hinweis: Diese Inhalte wurden mit Unterstützung von Künstlicher Intelligenz erstellt und redaktionell überprüft (Transparenzhinweis gemäß Art. 50 EU AI Act).*
